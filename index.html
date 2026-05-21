@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spark Que Tech Solutions — IT Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">Spark Que</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <button class="cta" id="cta-top">Get Started</button>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Modern IT Solutions for Growing Businesses</h1>
+          <p>We build performant websites, dashboards and integrations to help your business scale.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#contact">Contact Us</a>
+            <a class="btn outline" href="#services">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-illustration" aria-hidden="true">
+          <div class="card">Your product, faster.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Us</h2>
+      <p>Spark Que Tech Solutions is a boutique IT services company specializing in frontend and backend development, website redesigns, and API integrations.</p>
+    </section>
+
+    <section id="services" class="services container">
+      <h2>Services</h2>
+      <div class="service-grid">
+        <div class="service">
+          <h3>Web Development</h3>
+          <p>Responsive websites, SPAs, and e-commerce solutions.</p>
+        </div>
+        <div class="service">
+          <h3>UI/UX Design</h3>
+          <p>Clean, accessible interfaces focused on conversion.</p>
+        </div>
+        <div class="service">
+          <h3>API Integration</h3>
+          <p>Connect platforms securely and reliably.</p>
+        </div>
+        <div class="service">
+          <h3>Performance</h3>
+          <p>Speed and SEO optimizations for better engagement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>Send us a message and we will get back within 24 hours.</p>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="row">
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Email address" required>
+        </div>
+        <textarea id="message" rows="5" placeholder="How can we help?" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+        </div>
+        <p id="form-msg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Spark Que Tech Solutions</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
